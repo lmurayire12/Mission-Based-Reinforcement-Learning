@@ -1,0 +1,211 @@
+{
+    "algorithm": "dqn",
+    "n_trials": 10,
+    "best_value": -9.97661018371582,
+    "best_params": {
+        "learning_rate": 0.0003550304858128307,
+        "buffer_size": 50000,
+        "batch_size": 32,
+        "gamma": 0.9522161371566163,
+        "tau": 0.009462175356461485,
+        "target_update_interval": 2000,
+        "exploration_fraction": 0.2427013306774357,
+        "exploration_final_eps": 0.03528410587186427,
+        "network_arch": [
+            256,
+            128
+        ]
+    },
+    "all_trials": [
+        {
+            "number": 0,
+            "value": -23.30313491821289,
+            "params": {
+                "learning_rate": 5.6115164153345e-05,
+                "buffer_size": 50000,
+                "batch_size": 32,
+                "gamma": 0.9924426311429718,
+                "tau": 0.06358358856676251,
+                "target_update_interval": 2000,
+                "exploration_fraction": 0.4329770563201687,
+                "exploration_final_eps": 0.029110519961044856,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 1,
+            "value": -13.587834358215332,
+            "params": {
+                "learning_rate": 0.00011207606211860574,
+                "buffer_size": 200000,
+                "batch_size": 128,
+                "gamma": 0.9723474292266348,
+                "tau": 0.22673986523780384,
+                "target_update_interval": 2000,
+                "exploration_fraction": 0.1185801650879991,
+                "exploration_final_eps": 0.06467903667112945,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 2,
+            "value": -22.7415771484375,
+            "params": {
+                "learning_rate": 0.0008536189862866829,
+                "buffer_size": 50000,
+                "batch_size": 32,
+                "gamma": 0.9742636685954522,
+                "tau": 0.00126813521690846,
+                "target_update_interval": 500,
+                "exploration_fraction": 0.2246844304357644,
+                "exploration_final_eps": 0.05680612190600298,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 3,
+            "value": -9.97661018371582,
+            "params": {
+                "learning_rate": 0.0003550304858128307,
+                "buffer_size": 50000,
+                "batch_size": 32,
+                "gamma": 0.9522161371566163,
+                "tau": 0.009462175356461485,
+                "target_update_interval": 2000,
+                "exploration_fraction": 0.2427013306774357,
+                "exploration_final_eps": 0.03528410587186427,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 4,
+            "value": -32.42678451538086,
+            "params": {
+                "learning_rate": 1.4096175149815848e-05,
+                "buffer_size": 50000,
+                "batch_size": 64,
+                "gamma": 0.9857213512340084,
+                "tau": 0.20597335357437188,
+                "target_update_interval": 1000,
+                "exploration_fraction": 0.4452413703502375,
+                "exploration_final_eps": 0.06609683141448022,
+                "network_arch": [
+                    128,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 5,
+            "value": -11.743210792541504,
+            "params": {
+                "learning_rate": 4.4706085467784903e-05,
+                "buffer_size": 200000,
+                "batch_size": 128,
+                "gamma": 0.9872784673822279,
+                "tau": 0.0482871521617921,
+                "target_update_interval": 500,
+                "exploration_fraction": 0.27101640734341986,
+                "exploration_final_eps": 0.012287721406968568,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 6,
+            "value": -12.964241027832031,
+            "params": {
+                "learning_rate": 4.253162363790868e-05,
+                "buffer_size": 100000,
+                "batch_size": 64,
+                "gamma": 0.9537720155816108,
+                "tau": 0.0074003857590873735,
+                "target_update_interval": 1000,
+                "exploration_fraction": 0.35336150260416943,
+                "exploration_final_eps": 0.0884314531168946,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 7,
+            "value": -18.077232360839844,
+            "params": {
+                "learning_rate": 0.00011986281799901183,
+                "buffer_size": 100000,
+                "batch_size": 128,
+                "gamma": 0.9900827235302021,
+                "tau": 0.38211294416912245,
+                "target_update_interval": 1000,
+                "exploration_fraction": 0.1888431241882921,
+                "exploration_final_eps": 0.020787883060031452,
+                "network_arch": [
+                    256,
+                    256
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 8,
+            "value": -11.039738655090332,
+            "params": {
+                "learning_rate": 0.00010903884523201111,
+                "buffer_size": 200000,
+                "batch_size": 32,
+                "gamma": 0.9647430371810217,
+                "tau": 0.007153547794693156,
+                "target_update_interval": 1000,
+                "exploration_fraction": 0.12059150049999574,
+                "exploration_final_eps": 0.035078181781295036,
+                "network_arch": [
+                    128,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 9,
+            "value": -32.551536560058594,
+            "params": {
+                "learning_rate": 9.525889086580776e-05,
+                "buffer_size": 50000,
+                "batch_size": 32,
+                "gamma": 0.9680213735032434,
+                "tau": 0.07887102624766473,
+                "target_update_interval": 500,
+                "exploration_fraction": 0.43412099823569517,
+                "exploration_final_eps": 0.03887020584745623,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        }
+    ]
+}

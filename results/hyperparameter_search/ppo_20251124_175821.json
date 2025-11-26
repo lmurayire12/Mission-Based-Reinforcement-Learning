@@ -1,0 +1,264 @@
+{
+    "algorithm": "ppo",
+    "n_trials": 10,
+    "best_value": -2.5764293670654297,
+    "best_params": {
+        "learning_rate": 9.525889086580776e-05,
+        "n_steps": 512,
+        "batch_size": 32,
+        "n_epochs": 7,
+        "gamma": 0.9809829856990854,
+        "gae_lambda": 0.9570176739684805,
+        "clip_range": 0.20715493681495167,
+        "ent_coef": 0.00902897700544083,
+        "vf_coef": 0.6341209982356951,
+        "max_grad_norm": 0.5245460454802151,
+        "network_arch": [
+            256,
+            128
+        ]
+    },
+    "best_model_path": null,
+    "all_trials": [
+        {
+            "number": 0,
+            "value": -6.864523410797119,
+            "params": {
+                "learning_rate": 5.6115164153345e-05,
+                "n_steps": 512,
+                "batch_size": 32,
+                "n_epochs": 14,
+                "gamma": 0.9794546355754172,
+                "gae_lambda": 0.9637265320016442,
+                "clip_range": 0.10411689885916049,
+                "ent_coef": 0.09699098521619944,
+                "vf_coef": 0.6329770563201687,
+                "max_grad_norm": 0.44863737747479326,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_175821_final",
+            "mean_reward": -6.864523410797119,
+            "std_reward": 6.264074325561523
+        },
+        {
+            "number": 1,
+            "value": -7.755297660827637,
+            "params": {
+                "learning_rate": 0.00011207606211860574,
+                "n_steps": 2048,
+                "batch_size": 128,
+                "n_epochs": 8,
+                "gamma": 0.9884736221082576,
+                "gae_lambda": 0.9179706403942524,
+                "clip_range": 0.2028468876827223,
+                "ent_coef": 0.05924145688620425,
+                "vf_coef": 0.3185801650879991,
+                "max_grad_norm": 0.7252813963310067,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_181046_final",
+            "mean_reward": -7.755297660827637,
+            "std_reward": 6.933034896850586
+        },
+        {
+            "number": 2,
+            "value": -5.685760974884033,
+            "params": {
+                "learning_rate": 0.0008536189862866829,
+                "n_steps": 512,
+                "batch_size": 32,
+                "n_epochs": 9,
+                "gamma": 0.9516850375346456,
+                "gae_lambda": 0.9818388361870903,
+                "clip_range": 0.1517559963200034,
+                "ent_coef": 0.0662522284353982,
+                "vf_coef": 0.42468443043576437,
+                "max_grad_norm": 0.6640476148244676,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_181659_final",
+            "mean_reward": -5.685760974884033,
+            "std_reward": 9.816803932189941
+        },
+        {
+            "number": 3,
+            "value": -4.377044677734375,
+            "params": {
+                "learning_rate": 0.0003550304858128307,
+                "n_steps": 512,
+                "batch_size": 32,
+                "n_epochs": 3,
+                "gamma": 0.9659411862073999,
+                "gae_lambda": 0.9349809560720534,
+                "clip_range": 0.1542698063547792,
+                "ent_coef": 0.08287375091519295,
+                "vf_coef": 0.44270133067743567,
+                "max_grad_norm": 0.49665415678116653,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_182633_final",
+            "mean_reward": -4.377044677734375,
+            "std_reward": 3.313274621963501
+        },
+        {
+            "number": 4,
+            "value": -5.140020847320557,
+            "params": {
+                "learning_rate": 1.4096175149815848e-05,
+                "n_steps": 512,
+                "batch_size": 64,
+                "n_epochs": 12,
+                "gamma": 0.9877922469876114,
+                "gae_lambda": 0.9066640186560682,
+                "clip_range": 0.17169314570885452,
+                "ent_coef": 0.011586905952512973,
+                "vf_coef": 0.6452413703502373,
+                "max_grad_norm": 0.7363086887792905,
+                "network_arch": [
+                    128,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_183306_final",
+            "mean_reward": -5.140020847320557,
+            "std_reward": 7.7288289070129395
+        },
+        {
+            "number": 5,
+            "value": -7.679782867431641,
+            "params": {
+                "learning_rate": 4.4706085467784903e-05,
+                "n_steps": 2048,
+                "batch_size": 128,
+                "n_epochs": 12,
+                "gamma": 0.9775025826809053,
+                "gae_lambda": 0.9693870461959104,
+                "clip_range": 0.19875911927287815,
+                "ent_coef": 0.05227328293819941,
+                "vf_coef": 0.4710164073434198,
+                "max_grad_norm": 0.3177933887208666,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_184140_final",
+            "mean_reward": -7.679782867431641,
+            "std_reward": 3.9190895557403564
+        },
+        {
+            "number": 6,
+            "value": -11.031290054321289,
+            "params": {
+                "learning_rate": 4.253162363790868e-05,
+                "n_steps": 1024,
+                "batch_size": 64,
+                "n_epochs": 4,
+                "gamma": 0.9641978211927746,
+                "gae_lambda": 0.9145099158528605,
+                "clip_range": 0.2859395304685146,
+                "ent_coef": 0.0808120379564417,
+                "vf_coef": 0.5533615026041694,
+                "max_grad_norm": 0.9100224131314023,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_184836_final",
+            "mean_reward": -11.031290054321289,
+            "std_reward": 5.690832138061523
+        },
+        {
+            "number": 7,
+            "value": -7.285653114318848,
+            "params": {
+                "learning_rate": 0.00011986281799901183,
+                "n_steps": 1024,
+                "batch_size": 128,
+                "n_epochs": 13,
+                "gamma": 0.9921757985795608,
+                "gae_lambda": 0.9006256917478072,
+                "clip_range": 0.20214946051551314,
+                "ent_coef": 0.041741100314877905,
+                "vf_coef": 0.3888431241882921,
+                "max_grad_norm": 0.38390575713357794,
+                "network_arch": [
+                    256,
+                    256
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_185439_final",
+            "mean_reward": -7.285653114318848,
+            "std_reward": 4.205399990081787
+        },
+        {
+            "number": 8,
+            "value": -7.304257392883301,
+            "params": {
+                "learning_rate": 0.00010903884523201111,
+                "n_steps": 2048,
+                "batch_size": 32,
+                "n_epochs": 6,
+                "gamma": 0.9639571842244958,
+                "gae_lambda": 0.903319825261908,
+                "clip_range": 0.22191286679597938,
+                "ent_coef": 0.05026790232288615,
+                "vf_coef": 0.32059150049999574,
+                "max_grad_norm": 0.495052524965628,
+                "network_arch": [
+                    128,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_190347_final",
+            "mean_reward": -7.304257392883301,
+            "std_reward": 5.087583541870117
+        },
+        {
+            "number": 9,
+            "value": -2.5764293670654297,
+            "params": {
+                "learning_rate": 9.525889086580776e-05,
+                "n_steps": 512,
+                "batch_size": 32,
+                "n_epochs": 7,
+                "gamma": 0.9809829856990854,
+                "gae_lambda": 0.9570176739684805,
+                "clip_range": 0.20715493681495167,
+                "ent_coef": 0.00902897700544083,
+                "vf_coef": 0.6341209982356951,
+                "max_grad_norm": 0.5245460454802151,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\pg\\ppo\\ppo_20251124_191620_final",
+            "mean_reward": -2.5764293670654297,
+            "std_reward": 3.0168473720550537
+        }
+    ]
+}

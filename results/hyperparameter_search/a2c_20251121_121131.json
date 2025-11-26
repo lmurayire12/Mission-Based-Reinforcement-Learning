@@ -1,0 +1,200 @@
+{
+    "algorithm": "a2c",
+    "n_trials": 10,
+    "best_value": -0.9816418886184692,
+    "best_params": {
+        "learning_rate": 0.00011103647313054615,
+        "n_steps": 5,
+        "gamma": 0.95154003009865,
+        "gae_lambda": 0.963641041126378,
+        "ent_coef": 0.03143559810763267,
+        "vf_coef": 0.5034282764658811,
+        "max_grad_norm": 0.9352965317482651,
+        "network_arch": [
+            256,
+            128
+        ]
+    },
+    "all_trials": [
+        {
+            "number": 0,
+            "value": -3.848602771759033,
+            "params": {
+                "learning_rate": 5.6115164153345e-05,
+                "n_steps": 5,
+                "gamma": 0.9576449133816793,
+                "gae_lambda": 0.9155994520336203,
+                "ent_coef": 0.005808361216819946,
+                "vf_coef": 0.6464704583099741,
+                "max_grad_norm": 0.7207805082202461,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 1,
+            "value": -4.580267429351807,
+            "params": {
+                "learning_rate": 0.000462258900102083,
+                "n_steps": 5,
+                "gamma": 0.9649078699050173,
+                "gae_lambda": 0.9524756431632238,
+                "ent_coef": 0.04319450186421158,
+                "vf_coef": 0.41649165607921673,
+                "max_grad_norm": 0.7282970263056656,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 2,
+            "value": -7.32180118560791,
+            "params": {
+                "learning_rate": 8.168455894760161e-05,
+                "n_steps": 5,
+                "gamma": 0.97902831387424,
+                "gae_lambda": 0.9046450412719997,
+                "ent_coef": 0.06075448519014384,
+                "vf_coef": 0.3682096494749166,
+                "max_grad_norm": 0.3455361150896956,
+                "network_arch": [
+                    256,
+                    256
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 3,
+            "value": -4.821715354919434,
+            "params": {
+                "learning_rate": 4.066563313514796e-05,
+                "n_steps": 10,
+                "gamma": 0.9559798735073941,
+                "gae_lambda": 0.949517691011127,
+                "ent_coef": 0.0034388521115218396,
+                "vf_coef": 0.6637281608315128,
+                "max_grad_norm": 0.48114598712001183,
+                "network_arch": [
+                    128,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 4,
+            "value": -4.929325580596924,
+            "params": {
+                "learning_rate": 0.00012399967836846095,
+                "n_steps": 10,
+                "gamma": 0.9960354481366452,
+                "gae_lambda": 0.9894827350427648,
+                "ent_coef": 0.05978999788110852,
+                "vf_coef": 0.6687496940092467,
+                "max_grad_norm": 0.36194475143634364,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 5,
+            "value": -4.3581013679504395,
+            "params": {
+                "learning_rate": 5.989003672254293e-05,
+                "n_steps": 10,
+                "gamma": 0.9637657909746816,
+                "gae_lambda": 0.9542696083158249,
+                "ent_coef": 0.014092422497476265,
+                "vf_coef": 0.6208787923016159,
+                "max_grad_norm": 0.35218545057583955,
+                "network_arch": [
+                    128,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 6,
+            "value": -5.739534854888916,
+            "params": {
+                "learning_rate": 1.0257563974185649e-05,
+                "n_steps": 5,
+                "gamma": 0.9877922469876114,
+                "gae_lambda": 0.907404465173409,
+                "ent_coef": 0.035846572854427265,
+                "vf_coef": 0.34634762381005185,
+                "max_grad_norm": 0.9041723981129155,
+                "network_arch": [
+                    128,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 7,
+            "value": -6.655236721038818,
+            "params": {
+                "learning_rate": 4.187594718900626e-05,
+                "n_steps": 10,
+                "gamma": 0.99347342438624,
+                "gae_lambda": 0.9472214925161949,
+                "ent_coef": 0.01195942459383017,
+                "vf_coef": 0.5852979148891979,
+                "max_grad_norm": 0.8325495340318281,
+                "network_arch": [
+                    256,
+                    256
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 8,
+            "value": -0.9816418886184692,
+            "params": {
+                "learning_rate": 0.00011103647313054615,
+                "n_steps": 5,
+                "gamma": 0.95154003009865,
+                "gae_lambda": 0.963641041126378,
+                "ent_coef": 0.03143559810763267,
+                "vf_coef": 0.5034282764658811,
+                "max_grad_norm": 0.9352965317482651,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 9,
+            "value": -7.681248664855957,
+            "params": {
+                "learning_rate": 2.8681134821030064e-05,
+                "n_steps": 10,
+                "gamma": 0.9955551849647861,
+                "gae_lambda": 0.9808120379564417,
+                "ent_coef": 0.06334037565104235,
+                "vf_coef": 0.6485842360750871,
+                "max_grad_norm": 0.8625704538293801,
+                "network_arch": [
+                    256,
+                    256
+                ]
+            },
+            "state": "COMPLETE"
+        }
+    ]
+}

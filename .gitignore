@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Training logs
+logs/
+
+# Large model files (keep only best models)
+models/dqn/dqn_*/
+models/pg/ppo/ppo_*/
+models/pg/a2c/a2c_*/
+models/pg/reinforce_*_ep*.pt
+models/pg/reinforce_*_final.pt
+
+# Video script (personal)
+VIDEO_SCRIPT.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,167 @@
+{
+    "algorithm": "reinforce",
+    "n_trials": 10,
+    "best_value": -21.602515800014352,
+    "best_params": {
+        "learning_rate": 4.059611610484306e-05,
+        "gamma": 0.9757130651499797,
+        "network_arch": [
+            256,
+            128
+        ],
+        "normalize_returns": false,
+        "grad_clip": 1.0495427649405376
+    },
+    "all_trials": [
+        {
+            "number": 0,
+            "value": -39.98434582187384,
+            "params": {
+                "learning_rate": 5.6115164153345e-05,
+                "gamma": 0.9965850010140859,
+                "network_arch": [
+                    128,
+                    128
+                ],
+                "normalize_returns": true,
+                "grad_clip": 1.7992642186624028
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 1,
+            "value": -53.4359699389433,
+            "params": {
+                "learning_rate": 0.00015930522616241006,
+                "gamma": 0.9846955563120062,
+                "network_arch": [
+                    256,
+                    256
+                ],
+                "normalize_returns": true,
+                "grad_clip": 0.7751067647801507
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 2,
+            "value": -21.602515800014352,
+            "params": {
+                "learning_rate": 4.059611610484306e-05,
+                "gamma": 0.9757130651499797,
+                "network_arch": [
+                    256,
+                    128
+                ],
+                "normalize_returns": false,
+                "grad_clip": 1.0495427649405376
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 3,
+            "value": -125.96871717786044,
+            "params": {
+                "learning_rate": 8.168455894760161e-05,
+                "gamma": 0.9884736221082576,
+                "network_arch": [
+                    256,
+                    128
+                ],
+                "normalize_returns": false,
+                "grad_clip": 0.7557861855309373
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 4,
+            "value": -111.75213910559246,
+            "params": {
+                "learning_rate": 1.3492834268013232e-05,
+                "gamma": 0.9964953913254133,
+                "network_arch": [
+                    128,
+                    128
+                ],
+                "normalize_returns": false,
+                "grad_clip": 1.1602287406094018
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 5,
+            "value": -90.40801597264479,
+            "params": {
+                "learning_rate": 1.7541893487450798e-05,
+                "gamma": 0.9742636685954522,
+                "network_arch": [
+                    256,
+                    256
+                ],
+                "normalize_returns": true,
+                "grad_clip": 1.2801020317667162
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 6,
+            "value": -163.08199735243812,
+            "params": {
+                "learning_rate": 0.00012399967836846095,
+                "gamma": 0.9590578683207508,
+                "network_arch": [
+                    128,
+                    128
+                ],
+                "normalize_returns": true,
+                "grad_clip": 1.8828113525346752
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 7,
+            "value": -206.94420503063256,
+            "params": {
+                "learning_rate": 1.5030900645056805e-05,
+                "gamma": 0.9596031602585381,
+                "network_arch": [
+                    256,
+                    128
+                ],
+                "normalize_returns": false,
+                "grad_clip": 1.0351299900403839
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 8,
+            "value": -154.34858298474805,
+            "params": {
+                "learning_rate": 3.646439558980719e-05,
+                "gamma": 0.9765921080747542,
+                "network_arch": [
+                    256,
+                    256
+                ],
+                "normalize_returns": true,
+                "grad_clip": 0.7980735223012586
+            },
+            "state": "COMPLETE"
+        },
+        {
+            "number": 9,
+            "value": -63.63760514367611,
+            "params": {
+                "learning_rate": 1.0257563974185649e-05,
+                "gamma": 0.9899576099942868,
+                "network_arch": [
+                    256,
+                    128
+                ],
+                "normalize_returns": false,
+                "grad_clip": 0.6738035892876946
+            },
+            "state": "COMPLETE"
+        }
+    ]
+}

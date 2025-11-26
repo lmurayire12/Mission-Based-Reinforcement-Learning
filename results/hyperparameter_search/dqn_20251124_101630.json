@@ -1,0 +1,40 @@
+{
+    "algorithm": "dqn",
+    "n_trials": 10,
+    "best_value": -1.2062820196151733,
+    "best_params": {
+        "learning_rate": 9.525889086580776e-05,
+        "buffer_size": 50000,
+        "batch_size": 32,
+        "gamma": 0.9680213735032434,
+        "tau": 0.07887102624766473,
+        "target_update_interval": 500,
+        "exploration_fraction": 0.43412099823569517,
+        "exploration_final_eps": 0.03887020584745623,
+        "network_arch": [
+            256,
+            128
+        ]
+    },
+    "best_model_path": null,
+    "all_trials": [
+        {
+            "number": 0,
+            "value": -7.0795745849609375,
+            "params": {
+                "learning_rate": 5.6115164153345e-05,
+                "buffer_size": 50000,
+                "batch_size": 32,
+                "gamma": 0.9924426311429718,
+                "tau": 0.06358358856676251,
+                "target_update_interval": 2000,
+                "exploration_fraction": 0.4329770563201687,
+                "exploration_final_eps": 0.029110519961044856,
+                "network_arch": [
+                    256,
+                    128
+                ]
+            },
+            "state": "COMPLETE",
+            "model_path": "C:\\Users\\HP\\Documents\\Mission-Based-Reinforcement-Learning\\models\\dqn\\dqn_20251124_101630_final",
+            "mean_reward": 
